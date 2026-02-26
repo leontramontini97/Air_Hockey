@@ -1,0 +1,1 @@
+Note: experiments were produced in Cursor and Antigravity IDEs, with help of different AI Coding assistants. The rewards settings were prompted and asked for. 
